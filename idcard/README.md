@@ -51,5 +51,4 @@ Join our community of developers creating universal apps.
 # My React Native App
 
 ## Screenshot Aplikasi
-
-![Screenshot App](assets/screenshot.jpeg)
+![Screenshot Aplikasi](assets/screenshot.jpeg)
